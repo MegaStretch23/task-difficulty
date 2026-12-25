@@ -128,7 +128,7 @@ I use this idea for dispatching tasks in a multi-agent setup (see the [Fleet Sup
 
 ## Also by the author
 
-Unrelated to this tool, there is no paid version of task-difficulty. Other things I publish: a pay-per-event [SEC Form 4 insider cluster scanner](https://apify.com/johnveds15/sec-form4-insider-clusters) on Apify ($0.0004 per Form 4 filing parsed, $0.02 per insider cluster detected, price read from the Apify API on 2026-11-13), and two source-code packs for agent work on Gumroad: the [Agent-Turn Delta-Debugger CLI](https://vedovino.gumroad.com/l/zdwyic) ($25) and the [Agent log policy checker](https://vedovino.gumroad.com/l/agent-log-policy-checker) ($19), prices as listed on 2026-11-13.
+Unrelated to this tool, there is no paid version of task-difficulty. Other things I publish: a pay-per-event [SEC Form 4 insider cluster scanner](https://apify.com/johnveds15/sec-form4-insider-clusters) on Apify ($0.0004 per Form 4 filing parsed, $0.02 per insider cluster detected, price read from the Apify API on 2026-11-13), and two source-code packs for agent work on Gumroad: the [Agent-Turn Delta-Debugger CLI](https://vedovino.gumroad.com/l/zdwyic?utm_source=github&utm_medium=readme&utm_campaign=task-difficulty) ($25) and the [Agent log policy checker](https://vedovino.gumroad.com/l/agent-log-policy-checker?utm_source=github&utm_medium=readme&utm_campaign=task-difficulty) ($19), prices as listed on 2026-11-13.
 
 ## License
 
